@@ -4,7 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "start": "vite"
+    "start": "vite --mode sample",
+    "dev": "vite --mode development"
   },
   "dependencies": {
     "marked": "^15.0.12",
