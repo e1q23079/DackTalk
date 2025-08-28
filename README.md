@@ -2,6 +2,10 @@
 
 ## はじめに
 
+### RAKUS Tech Lab インターンシップ 東京②コース
+
+[RAKUS Tech Lab インターンシップ](https://fresh-recruit.rakus.co.jp/engineer/internship/)
+
 ### 開発したアプリの概要紹介
 
 #### 開発を妨げない ポップアップ型 チャットアプリ
